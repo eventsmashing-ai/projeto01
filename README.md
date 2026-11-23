@@ -1,5 +1,8 @@
 # Meu primeiro projeto
 Estou aprendendo Git e GitHub.
-projeto01
+
+**Projeto 01**
 
 Este é o meu primeiro projeto utilizando o git e github.
+
+- Adicionando mais uma modificação no README.md
