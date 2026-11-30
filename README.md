@@ -6,3 +6,5 @@ Estou aprendendo Git e GitHub.
 Este é o meu primeiro projeto utilizando o git e github.
 
 - Adicionando mais uma modificação no README.md
+
+- Adicionada uma nova branch no projeto 
